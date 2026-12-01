@@ -1,6 +1,6 @@
 {
   "name": "starpop",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "author": {
     "name": "Starpop",
     "email": "support@starpop.ai",
@@ -16,12 +16,11 @@
     "creative"
   ],
   "description": "Create ads with Starpop: brand and product context, image, video, speech, and music generation, reference-video replication, and Starpop's production skills. Finished outputs are saved to ./starpop/<project>/.",
-  "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Starpop",
     "shortDescription": "On-brand image and video ads",
-    "longDescription": "Starpop makes ads with your agent. Import a brand and its products from a website, search proven ads for ideas, then generate on-brand images, videos, voiceovers, and music, replicate a reference video's format, and edit the results into finished ads. Bundled skills carry Starpop's production rules and ad formats, such as podcast ads, explainers, and animated characters. For marketers, founders, and agencies who make paid-social and short-form video ads. Requires a Starpop account; it works with the brands, products, and media saved in that account's organizations.",
+    "longDescription": "Starpop makes ads with your agent. Import a brand and its products from a website, search proven ads for ideas, then generate on-brand images, videos, voiceovers, and music, replicate a reference video's format, and edit the results into finished ads. Starpop's skills, loaded in their latest version as the agent needs them, carry its production rules and ad formats, such as podcast ads, explainers, and animated characters. For marketers, founders, and agencies who make paid-social and short-form video ads. Requires a Starpop account; it works with the brands, products, and media saved in that account's organizations.",
     "developerName": "Starpop",
     "category": "Productivity",
     "capabilities": [

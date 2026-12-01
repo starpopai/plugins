@@ -1,6 +1,6 @@
 # Starpop
 
-Starpop makes ads with your agent. Import a brand and its products from a website, search proven ads for ideas, then generate on-brand images, videos, voiceovers, and music, replicate a reference video's format, and edit the results into finished ads. Bundled skills carry Starpop's production rules and ad formats, such as podcast ads, explainers, and animated characters. For marketers, founders, and agencies who make paid-social and short-form video ads. Requires a Starpop account; it works with the brands, products, and media saved in that account's organizations.
+Starpop makes ads with your agent. Import a brand and its products from a website, search proven ads for ideas, then generate on-brand images, videos, voiceovers, and music, replicate a reference video's format, and edit the results into finished ads. Starpop's skills, loaded in their latest version as the agent needs them, carry its production rules and ad formats, such as podcast ads, explainers, and animated characters. For marketers, founders, and agencies who make paid-social and short-form video ads. Requires a Starpop account; it works with the brands, products, and media saved in that account's organizations.
 
 ## What it connects to
 
@@ -15,22 +15,7 @@ The plugin runs no scripts. In coding agents with file access, Starpop asks the 
 
 ## Skills
 
-- `starpop-foundations`
-- `replicate-video`
-- `icp-research-and-offering-analysis`
-- `animated-talking-character`
-- `whiteboard-explainer`
-- `parchment-history-explainer`
-- `skeleton-ads`
-- `ai-podcast-ads`
-- `zack-d-films`
-- `paper-animation`
-- `claymation-animation`
-- `disney-pixar-animation`
-- `cinematic-3d-animation`
-- `comic-illustration-animation`
-- `chibi-3d-animation`
-- `wool-crochet-animation`
+Starpop's skills aren't installed with the plugin. They are updated without a new plugin release, so the agent lists them with `list_skills` and reads the current version with `get_skill` when it needs one.
 
 ## Support
 
