@@ -31,7 +31,6 @@ In Claude Code, after a Starpop tool finishes media, a hook runs `scripts/save-s
 - `comic-illustration-animation`
 - `chibi-3d-animation`
 - `wool-crochet-animation`
-- `song-style-ad`
 
 ## Install
 

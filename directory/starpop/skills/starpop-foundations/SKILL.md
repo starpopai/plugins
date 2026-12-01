@@ -356,11 +356,30 @@ If a generation depends on unfinished media:
 
 Music is generated as its own asset and assembled with visuals in the edit.
 
-Describe genre, vocal type, tempo, mood, and production concisely.
-
-Use references to artists and song references if that provides more clarity than a description.
+Describe genre, vocal type, tempo, mood, and production in under 25 words.
 
 Preserve exact supplied lyrics, and put every section tag on its own line.
+
+# Songs
+
+In a song ad, the lyrics are the script and the song is the clock. The active format sets the look.
+
+Supplied lyrics or a supplied song are the song, and an active workflow's lyric rules take precedence. Otherwise, write 2–3 song scripts that differ in point of view, mood, or hook, and let the user pick one:
+
+- Write in the audience's language, in a genre that fits the audience.
+- Land the hook in the first five seconds.
+- Sing the customer outcome the angle names, not the brand name.
+- Write a real song with verses, a chorus, and rhyme, never a chant.
+- Keep lines short and visual, 6–9 words, about one shot each.
+- Length follows the lyric: about 2.5 sung words per second in English. Promise a length only when the user asks for one.
+
+For a song with lyrics, start the vocals immediately and end tight: open the lyrics with [Intro: vocals start immediately] and close them with [End], each on its own line, and ask for no instrumental intro, instrumental breaks, long outro, or spoken word.
+
+Generate the song whole, once; never generate sections separately. Before storyboarding, compare its transcript with the lyrics. If lines are missing or it ends early, tell the user, then regenerate it whole or shorten the lyrics.
+
+The storyboard and the edit cover the song from its first sung word to its end, instrumental stretches and outro included; only the head before the first sung word may be trimmed.
+
+In shots without on-camera singing, prompts ban speech and keep mouths closed. A generation with no singing shot gets no song audio.
 
 
 

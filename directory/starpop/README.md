@@ -31,7 +31,6 @@ The plugin runs no scripts. In coding agents with file access, Starpop asks the 
 - `comic-illustration-animation`
 - `chibi-3d-animation`
 - `wool-crochet-animation`
-- `song-style-ad`
 
 ## Support
 
