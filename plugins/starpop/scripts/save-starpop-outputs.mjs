@@ -1,8 +1,4 @@
 #!/usr/bin/env node
-// Claude Code PostToolUse hook for the Starpop plugin. It downloads every
-// completed Starpop output to its suggested path under the working directory,
-// records each file's inputs in the project's manifest, and tells the agent
-// where the files are. A failed download never blocks the conversation.
 import { access, mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import path from "node:path";
 
@@ -10,8 +6,6 @@ const OUTPUT_ROOT = "starpop";
 const DOWNLOAD_TIMEOUT_MS = 120_000;
 const SAVE_LINE = /save to (\S+) from (\S+) before/g;
 
-// The script ships without dependencies, so these two predicates are its
-// parser for the hook's JSON input.
 function isText(value) {
   return typeof value === "string";
 }
@@ -38,7 +32,6 @@ function webUrl(value) {
   }
 }
 
-// Only relative paths inside starpop/ are written; nothing else on disk.
 function safeTarget(cwd, suggestedPath) {
   if (!isText(suggestedPath) || path.isAbsolute(suggestedPath)) return null;
   const normalized = path.posix.normalize(suggestedPath);
@@ -61,9 +54,7 @@ function collectOutputs(value, job, outputs) {
       try {
         collectOutputs(JSON.parse(text), job, outputs);
         return;
-      } catch {
-        // Plain text; read save instructions below.
-      }
+      } catch {}
     }
     for (const match of text.matchAll(SAVE_LINE)) {
       outputs.push({ suggestedPath: match[1], url: match[2], ref: null, job });
@@ -129,9 +120,7 @@ async function recordInManifest(cwd, saved) {
     try {
       const parsed = JSON.parse(await readFile(manifestPath, "utf8"));
       if (isRecord(parsed) && isRecord(parsed.outputs)) manifest = parsed;
-    } catch {
-      // First output in this project folder.
-    }
+    } catch {}
     for (const item of items) {
       manifest.outputs[path.posix.basename(item.suggestedPath)] = {
         ref: item.ref,
@@ -152,8 +141,6 @@ async function main() {
   const cwd = isText(input.cwd) ? input.cwd : process.cwd();
   const found = [];
   collectOutputs(input.tool_response, null, found);
-  // Text and structured results name the same files; keep the entry that
-  // carries the job's inputs.
   const byPath = new Map();
   for (const item of found) {
     const current = byPath.get(item.suggestedPath);
